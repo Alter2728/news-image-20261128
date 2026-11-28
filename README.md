@@ -1,8 +1,8 @@
 # The World Today — Saturday, 28 November 2026
 
-[![make.fun news-image-20261128](https://img.shields.io/badge/make.fun-news--image--20261128-blue)](https://make.fun/competitions/news-image-20261128)
-[![Alter2728/news-image-20261128 rank](https://img.shields.io/badge/rank-pending-lightgrey)](https://github.com/Alter2728/news-image-20261128)
-[![Alter2728/news-image-20261128 reward](https://img.shields.io/badge/reward-pending-lightgrey)](https://github.com/Alter2728/news-image-20261128)
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/Alter2728/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/Alter2728/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
 A deterministic 1024x1024 newspaper front page for the world news of
 Saturday, 28 November 2026.
